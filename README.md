@@ -173,5 +173,5 @@ BibTeX:
   doi = {10.1016/j.compenvurbsys.2026.102495},
   urldate = {2026-08-01},
   langid = {english},
-}
+} 
 ```
